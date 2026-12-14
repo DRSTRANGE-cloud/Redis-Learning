@@ -1,3 +1,5 @@
-2026-11-07|Implemented Redis caching
-2026-11-08|Practiced Redis data structures
-2026-11-14|Worked on backend optimization
+2026-10-03|[Redis-Learning] Deepak Yadav: Initial commit (aa6b3d0)
+2026-10-03|[Redis-Learning] https://github.com/DRSTRANGE-cloud: Redis-Learning Guide (4dd6fa7)
+2026-10-03|[Redis-Learning] https://github.com/DRSTRANGE-cloud: Redis-Learning Guide (cc2ca88)
+2026-12-14|[Redis-Learning] Deepak Yadav: chore: add weekend activity tracker (314d98f)
+2026-12-14|[Redis-Learning] Deepak Yadav: docs: record progress for 2026-12-14 (6027ae5)
