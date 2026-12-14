@@ -1,0 +1,3 @@
+2026-11-07|Implemented Redis caching
+2026-11-08|Practiced Redis data structures
+2026-11-14|Worked on backend optimization
