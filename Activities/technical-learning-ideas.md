@@ -1,68 +1,42 @@
 # Technical Learning and Project Ideas
 
-These are suggested learning topics and project ideas, not historical claims about completed work.
-
-
-## Python
-
-- Explore decorators, generators and context managers.
-- Implement reusable utility modules and exception handling.
-- Study asynchronous programming using asyncio.
-- Build REST APIs with FastAPI and Pydantic.
-
-## NumPy
-
-- Explore array broadcasting and vectorization.
-- Compare NumPy operations with native Python loops.
-- Study matrix operations and linear algebra.
-- Implement numerical data transformations.
-
-## Pandas
-
-- Clean datasets using DataFrame operations.
-- Explore groupby, merge and pivot_table.
-- Handle missing values and duplicate records.
-- Build a CSV data analysis pipeline.
-
-## MongoDB
-
-- Design normalized and embedded document schemas.
-- Explore aggregation pipelines.
-- Study compound indexes and query optimization.
-- Implement pagination and filtering.
-- Explore MongoDB transactions.
+Suggested future work; not verified historical activities.
 
 ## Redis
+- Build an API caching layer with TTL.
+- Implement distributed rate limiting.
+- Explore Redis Pub/Sub messaging.
+- Implement BullMQ background jobs.
+- Measure cache hit and miss ratios.
 
-- Implement caching for frequently accessed API responses.
-- Explore TTL-based cache expiration.
-- Study cache invalidation strategies.
-- Implement rate limiting with Redis.
-- Explore Redis Pub/Sub and background job queues.
+## MongoDB
+- Design optimized document schemas.
+- Implement aggregation pipelines.
+- Explore compound and text indexes.
+- Build an analytics dashboard.
+- Study transactions and pagination.
 
-## Backend Engineering
+## Python
+- Build reusable FastAPI services.
+- Explore asyncio and concurrent programming.
+- Implement Python logging and testing.
+- Build automated data processing scripts.
 
-- Implement JWT authentication and refresh tokens.
-- Explore API versioning and request validation.
-- Add structured logging and centralized error handling.
-- Study database connection pooling.
-- Explore Docker and Docker Compose.
+## Pandas and NumPy
+- Create a dataset cleaning pipeline.
+- Explore vectorization and broadcasting.
+- Analyze datasets using groupby and merge.
+- Build statistical data summaries.
 
-## AI and LLM Engineering
-
-- Build a semantic search pipeline using embeddings.
-- Explore RAG architecture and retrieval evaluation.
-- Implement structured LLM outputs.
-- Compare model latency and token usage.
-- Build an AI-powered document analysis prototype.
+## AI and LLM
+- Build a document-based RAG application.
+- Explore embedding-based semantic search.
+- Implement structured LLM responses.
+- Evaluate retrieval quality and latency.
 
 ## Project Ideas
-
-- Redis-powered API analytics and caching dashboard.
-- Python and Pandas-based GitHub activity analyzer.
-- MongoDB-based inventory and order management system.
-- FastAPI-based data processing service.
-- AI-powered resume and job description matcher.
-- Real-time application monitoring dashboard.
-- Personal finance data visualization platform.
-- Document search engine using RAG.
+- GitHub contribution analytics dashboard.
+- Redis-powered application monitoring system.
+- MongoDB inventory analytics platform.
+- Python-based automated data pipeline.
+- AI-powered document search engine.
